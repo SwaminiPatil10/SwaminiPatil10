@@ -1,29 +1,157 @@
-<h1 align="center">Hi 👋, I'm Swamini Patil</h1>
-<h3 align="center">A passionate MERN stack developer from India looking forward to ugrade in AI/ML</h3>
+# 👋 Hi, I'm Swamini Patil
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=swaminipatil10&label=Profile%20views&color=0e75b6&style=flat" alt="swaminipatil10" /> </p>
+<div align="center">
+  
+  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=MERN+Stack+Developer;AI%2FML+Enthusiast;Full+Stack+Engineer;Problem+Solver)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=swaminipatil10" alt="swaminipatil10" /></a> </p>
+  <img src="https://komarev.com/ghpvc/?username=swaminipatil10&label=Profile%20Views&color=58A6FF&style=for-the-badge" alt="Profile Views" />
+  
+</div>
 
-- 🌱 I’m currently learning **AI/ML**
+## 🚀 About Me
 
-- 💬 Ask me about **Git, Github, node.js, mongodb, javascript**
+```javascript
+const swamini = {
+    location: "India 🇮🇳",
+    currentFocus: "AI/ML & Full Stack Development",
+    languages: ["JavaScript", "Python", "Java", "C++"],
+    frameworks: ["React.js", "Node.js", "Next.js", "Django"],
+    databases: ["MongoDB", "MySQL", "Firebase"],
+    cloud: ["Google Cloud Platform"],
+    currentlyLearning: ["Machine Learning", "Deep Learning", "TensorFlow"],
+    askMeAbout: ["Git", "GitHub", "Node.js", "MongoDB", "JavaScript"],
+    email: "patil.swamini2255@gmail.com",
+    funFact: "I debug code faster than I debug my life! 😄"
+};
+```
 
-- 📫 How to reach me **patil.swamini2255@gmail.com**
+## 💫 Current Status
 
-- ⚡ Fun fact **null**
+- 🌱 **Learning:** Advanced AI/ML concepts and Deep Learning
+- 🔭 **Working on:** Full-stack web applications with modern technologies
+- 💡 **Exploring:** Cloud computing and DevOps practices
+- 🎯 **Goal:** Transitioning into AI/ML engineering
+- ⚡ **Fun Fact:** I can turn coffee into code!
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/swaminipatil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="swaminipatil" height="30" width="40" /></a>
-</p>
+## 🛠️ Tech Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+### Frontend
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vue&theme=dark" />
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=swaminipatil10&show_icons=true&locale=en&layout=compact" alt="swaminipatil10" /></p>
+### Backend
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,python,java,django&theme=dark" />
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=swaminipatil10&show_icons=true&locale=en" alt="swaminipatil10" /></p>
+### Databases & Cloud
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,gcp&theme=dark" />
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=swaminipatil10&" alt="swaminipatil10" /></p>
+### Tools & Others
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,android,matlab,tensorflow&theme=dark" />
+</div>
 
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=swaminipatil10&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=swaminipatil10&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=swaminipatil10&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak Stats" />
+</div>
+
+## 🏆 GitHub Trophies
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=swaminipatil10&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" />
+</div>
+
+## 📈 Contribution Graph
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=swaminipatil10&theme=github-compact&hide_border=true&bg_color=0D1117" />
+</div>
+
+## 🎯 Skills Progress
+
+```text
+JavaScript    ████████████████████  95%
+React.js      ████████████████████  90%
+Node.js       ███████████████████   85%
+MongoDB       ███████████████████   85%
+Python        ██████████████████    80%
+AI/ML         ████████████          60%
+```
+
+## 🌟 Featured Projects
+
+<div align="center">
+  
+  [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=swaminipatil10&repo=your-repo-name&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/swaminipatil10/your-repo-name)
+  [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=swaminipatil10&repo=another-repo&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/swaminipatil10/another-repo)
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/swaminipatil)
+  [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patil.swamini2255@gmail.com)
+  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swaminipatil10)
+
+</div>
+
+## 💭 Quote of the Day
+
+<div align="center">
+  
+  ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+  
+</div>
+
+## 🎨 Extras
+
+<details>
+<summary>🎯 2024 Goals</summary>
+<br>
+
+- [ ] Master TensorFlow and PyTorch
+- [ ] Build 3 AI/ML projects
+- [ ] Contribute to 5 open source projects
+- [ ] Learn DevOps and Cloud Architecture
+- [ ] Get AWS/GCP certification
+- [x] Improve GitHub profile (You're looking at it! 🎉)
+
+</details>
+
+<details>
+<summary>📚 Learning Resources</summary>
+<br>
+
+- **AI/ML:** Coursera, edX, Kaggle Learn
+- **Web Dev:** freeCodeCamp, MDN, JavaScript.info
+- **System Design:** High Scalability, AWS Architecture Center
+- **Practice:** LeetCode, HackerRank, Codewars
+
+</details>
+
+---
+
+<div align="center">
+  
+  **Thanks for visiting!** 😊
+  
+  ![Snake animation](https://github.com/swaminipatil10/swaminipatil10/blob/output/github-contribution-grid-snake-dark.svg)
+  
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Happy%20Coding!&fontSize=16&fontColor=fff&animation=twinkling"/>
+</div>
